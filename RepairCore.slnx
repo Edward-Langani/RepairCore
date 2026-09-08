@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="RepairCore.ADB/RepairCore.ADB.csproj" />
+  <Project Path="RepairCore.Core/RepairCore.Core.csproj" />
+  <Project Path="RepairCore.Device/RepairCore.Device.csproj" />
+  <Project Path="RepairCore.Diagnostics/RepairCore.Diagnostics.csproj" />
+  <Project Path="RepairCore.Firmware/RepairCore.Firmware.csproj" />
+  <Project Path="RepairCore.Logging/RepairCore.Logging.csproj" />
+</Solution>

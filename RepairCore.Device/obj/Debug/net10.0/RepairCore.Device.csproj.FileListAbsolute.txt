@@ -1,0 +1,11 @@
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\bin\Debug\net10.0\RepairCore.Device.deps.json
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\bin\Debug\net10.0\RepairCore.Device.dll
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\bin\Debug\net10.0\RepairCore.Device.pdb
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\RepairCore.Device.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\RepairCore.Device.AssemblyInfoInputs.cache
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\RepairCore.Device.AssemblyInfo.cs
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\RepairCore.Device.csproj.CoreCompileInputs.cache
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\RepairCore.Device.dll
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\refint\RepairCore.Device.dll
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\RepairCore.Device.pdb
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Device\obj\Debug\net10.0\ref\RepairCore.Device.dll

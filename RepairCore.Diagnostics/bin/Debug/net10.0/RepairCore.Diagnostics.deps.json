@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "RepairCore.Diagnostics/1.0.0": {
+        "dependencies": {
+          "RepairCore.Device": "1.0.0"
+        },
+        "runtime": {
+          "RepairCore.Diagnostics.dll": {}
+        }
+      },
+      "RepairCore.Device/1.0.0": {
+        "runtime": {
+          "RepairCore.Device.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RepairCore.Diagnostics/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepairCore.Device/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "RepairCore.App/1.0.0": {
+        "dependencies": {
+          "RepairCore.ADB": "1.0.0",
+          "RepairCore.Core": "1.0.0",
+          "RepairCore.Device": "1.0.0",
+          "RepairCore.Diagnostics": "1.0.0",
+          "RepairCore.Firmware": "1.0.0",
+          "RepairCore.Logging": "1.0.0"
+        },
+        "runtime": {
+          "RepairCore.App.dll": {}
+        }
+      },
+      "RepairCore.ADB/1.0.0": {
+        "dependencies": {
+          "RepairCore.Device": "1.0.0"
+        },
+        "runtime": {
+          "RepairCore.ADB.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RepairCore.Core/1.0.0": {
+        "runtime": {
+          "RepairCore.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RepairCore.Device/1.0.0": {
+        "runtime": {
+          "RepairCore.Device.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RepairCore.Diagnostics/1.0.0": {
+        "dependencies": {
+          "RepairCore.Device": "1.0.0"
+        },
+        "runtime": {
+          "RepairCore.Diagnostics.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RepairCore.Firmware/1.0.0": {
+        "runtime": {
+          "RepairCore.Firmware.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RepairCore.Logging/1.0.0": {
+        "runtime": {
+          "RepairCore.Logging.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RepairCore.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepairCore.ADB/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepairCore.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepairCore.Device/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepairCore.Diagnostics/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepairCore.Firmware/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepairCore.Logging/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

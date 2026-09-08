@@ -1,0 +1,11 @@
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\bin\Debug\net10.0\RepairCore.Logging.deps.json
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\bin\Debug\net10.0\RepairCore.Logging.dll
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\bin\Debug\net10.0\RepairCore.Logging.pdb
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\RepairCore.Logging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\RepairCore.Logging.AssemblyInfoInputs.cache
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\RepairCore.Logging.AssemblyInfo.cs
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\RepairCore.Logging.csproj.CoreCompileInputs.cache
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\RepairCore.Logging.dll
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\refint\RepairCore.Logging.dll
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\RepairCore.Logging.pdb
+C:\Users\Edico\Desktop\Projects\RepairCore\RepairCore.Logging\obj\Debug\net10.0\ref\RepairCore.Logging.dll
